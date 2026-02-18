@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MediBridge Uganda",
+  "description": "A telemedicine prototype for Uganda featuring AI triage, doctor consultations, and Mobile Money integration placeholders.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
